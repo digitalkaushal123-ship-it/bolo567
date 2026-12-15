@@ -109,8 +109,72 @@
   src="https://www.facebook.com/tr?id=1536189441727021&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
+
+  <style>
+    html { background: #080817; }
+    body {
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(219,39,119,.24), transparent 38%),
+        radial-gradient(ellipse at 88% 28%, rgba(37,99,235,.24), transparent 38%),
+        linear-gradient(145deg, #080817 0%, #101027 48%, #070b1c 100%) !important;
+      color: #f8fafc !important;
+    }
+    .bg-cyber-grid {
+      background-image:
+        linear-gradient(to right, rgba(219,39,119,.10) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(37,99,235,.10) 1px, transparent 1px) !important;
+    }
+    .bg-slate-950, .bg-slate-950\/90 {
+      background: linear-gradient(145deg, #171329 0%, #0b1025 55%, #11152d 100%) !important;
+    }
+    .badge-outer-glow {
+      box-shadow: 0 0 0 2px rgba(255,255,255,.08),
+        0 18px 35px rgba(0,0,0,.65),
+        0 0 42px rgba(219,39,119,.38),
+        0 0 55px rgba(37,99,235,.25),
+        inset 0 2px 5px rgba(255,255,255,.25) !important;
+    }
+    .badge-outer-glow > div {
+      background: radial-gradient(circle at 35% 20%, #29213f 0%, #11152d 48%, #080817 100%) !important;
+      border-color: rgba(96,165,250,.55) !important;
+      box-shadow: inset 0 8px 18px rgba(255,255,255,.08), inset 0 -12px 24px rgba(0,0,0,.7), 0 12px 25px rgba(0,0,0,.5) !important;
+    }
+    #downloadBtn {
+      transform: perspective(700px) translateY(-2px);
+      box-shadow: 0 8px 0 #07133d, 0 13px 24px rgba(0,0,0,.6),
+        0 0 30px rgba(219,39,119,.35), 0 0 38px rgba(37,99,235,.28) !important;
+      border: 1px solid rgba(255,255,255,.32) !important;
+      text-shadow: 0 2px 4px rgba(0,0,0,.55);
+    }
+    #downloadBtn:active {
+      transform: perspective(700px) translateY(4px) !important;
+      box-shadow: 0 2px 0 #07133d, 0 5px 12px rgba(0,0,0,.6) !important;
+    }
+    [aria-label="Featured names"] > div {
+      background: linear-gradient(145deg, #24142f, #101b38 70%, #0a1024) !important;
+      box-shadow: 0 7px 0 rgba(3,7,18,.95), 0 12px 20px rgba(0,0,0,.45),
+        inset 0 1px 0 rgba(255,255,255,.18) !important;
+      transform: perspective(500px) rotateX(4deg);
+    }
+    .pill-glow {
+      background: linear-gradient(145deg, #21152e, #101a32) !important;
+      border-color: rgba(96,165,250,.4) !important;
+      box-shadow: 0 6px 0 rgba(2,6,23,.8), 0 10px 24px rgba(0,0,0,.4), 0 0 20px rgba(37,99,235,.2) !important;
+    }
+    .rounded-2xl, .rounded-3xl, .rounded-xl {
+      box-shadow: 0 8px 20px rgba(0,0,0,.28);
+    }
+    h1 {
+      color: #fff !important;
+      text-shadow: 0 3px 0 #831843, 0 7px 18px rgba(219,39,119,.45), 0 0 24px rgba(37,99,235,.3);
+    }
+    .text-slate-400 { color: #aab4ce !important; }
+    .text-slate-300, .text-slate-200 { color: #dbeafe !important; }
+    #countdownTimer { text-shadow: 0 0 16px rgba(219,39,119,.5); }
+  </style>
+
 </head>
-<body class="min-h-screen bg-[#faf9ff] text-slate-900 flex items-center justify-center p-4 relative bg-cyber-grid selection:bg-pink-500 selection:text-white">
+<body class="min-h-screen bg-[#080817] text-white flex items-center justify-center p-4 relative bg-cyber-grid selection:bg-pink-500 selection:text-white">
 
   <!-- Ambient background glow points -->
   <div class="fixed top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-pink-500/10 rounded-full blur-[120px] pointer-events-none"></div>
@@ -127,7 +191,7 @@
       <!-- Main Badge Container -->
       <div class="relative w-48 h-48 sm:w-52 sm:h-52 rounded-full p-[3px] bg-gradient-to-b from-pink-500 via-blue-600 to-pink-800 badge-outer-glow flex items-center justify-center">
         <!-- Inner Disc Body -->
-        <div class="w-full h-full rounded-full bg-white border border-pink-200 flex flex-col items-center justify-center relative overflow-hidden shadow-inner">
+        <div class="w-full h-full rounded-full bg-slate-950 border border-pink-500/40 flex flex-col items-center justify-center relative overflow-hidden shadow-inner">
           
           <!-- Subtle Radial Arc Overlays -->
           <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(139,92,246,0.12),transparent_70%)]"></div>
@@ -178,37 +242,37 @@
     </div>
 
     <!-- LIVE NOW Capsule Pill -->
-    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-pink-200 pill-glow mb-4">
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-950 border border-pink-500/40 pill-glow mb-4">
       <span class="w-2.5 h-2.5 rounded-full bg-pink-500 animate-live-dot inline-block shadow-[0_0_8px_#db2777]"></span>
       <span class="text-xs uppercase font-extrabold tracking-widest text-pink-700">LIVE NOW</span>
     </div>
 
     <!-- Main Title BOLO567 -->
-    <h1 class="font-brand font-black text-4xl sm:text-5xl uppercase tracking-wider text-slate-900 text-center mb-1">
+    <h1 class="font-brand font-black text-4xl sm:text-5xl uppercase tracking-wider text-white text-center mb-1">
       BOLO567
     </h1>
 
     <!-- Member Count -->
-    <div class="text-slate-700 font-semibold text-base sm:text-lg mb-6 flex items-center justify-center gap-1.5">
-      <span class="text-slate-900 font-bold" id="memberCount">70,311+</span>
-      <span class="text-slate-500 font-normal">active members</span>
+    <div class="text-slate-200 font-semibold text-base sm:text-lg mb-6 flex items-center justify-center gap-1.5">
+      <span class="text-white font-bold" id="memberCount">70,311+</span>
+      <span class="text-slate-400 font-normal">active members</span>
     </div>
 
     <!-- Features Badges (100% Free & Instant Access) -->
     <div class="flex items-center justify-center gap-6 text-sm font-semibold mb-6">
-      <div class="flex items-center gap-2 text-slate-700">
+      <div class="flex items-center gap-2 text-slate-200">
         <i class="fa-solid fa-check text-pink-600 text-sm"></i>
         <span>100% Free</span>
       </div>
-      <div class="flex items-center gap-2 text-slate-700">
+      <div class="flex items-center gap-2 text-slate-200">
         <i class="fa-solid fa-bolt text-pink-600 text-sm"></i>
         <span>Instant Access</span>
       </div>
     </div>
 
     <!-- Offer Ends Countdown Box -->
-    <div class="w-full bg-white border border-pink-100 rounded-2xl py-3.5 px-6 mb-6 flex items-center justify-center gap-2.5 shadow-inner">
-      <span class="text-slate-500 font-bold tracking-wider text-xs sm:text-sm uppercase">OFFER ENDS IN:</span>
+    <div class="w-full bg-slate-950 border border-pink-500/30 rounded-2xl py-3.5 px-6 mb-6 flex items-center justify-center gap-2.5 shadow-inner">
+      <span class="text-slate-400 font-bold tracking-wider text-xs sm:text-sm uppercase">OFFER ENDS IN:</span>
       <div class="font-brand font-black text-pink-600 text-xl tracking-wider flex items-center" id="countdownTimer">
         <span id="minutes">14</span>:<span id="seconds">44</span>
       </div>
@@ -222,19 +286,19 @@
 
     <!-- Featured Names -->
     <div class="w-full mt-4 grid grid-cols-3 gap-2" aria-label="Featured names">
-      <div class="rounded-xl border border-pink-200 bg-white/90 px-2 py-3 text-center shadow-sm">
+      <div class="rounded-xl border border-pink-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
         <span class="block text-xs sm:text-sm font-extrabold text-pink-700">Main Mazar</span>
       </div>
-      <div class="rounded-xl border border-blue-200 bg-white/90 px-2 py-3 text-center shadow-sm">
+      <div class="rounded-xl border border-blue-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
         <span class="block text-xs sm:text-sm font-extrabold text-blue-700">Mila Day</span>
       </div>
-      <div class="rounded-xl border border-pink-200 bg-white/90 px-2 py-3 text-center shadow-sm">
+      <div class="rounded-xl border border-pink-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
         <span class="block text-xs sm:text-sm font-extrabold text-pink-700">Karnataka Day</span>
       </div>
     </div>
 
     <!-- Meta / Verification Footnotes -->
-    <div class="flex items-center justify-center flex-wrap gap-x-3 gap-y-1 text-xs text-slate-500 mt-4.5">
+    <div class="flex items-center justify-center flex-wrap gap-x-3 gap-y-1 text-xs text-slate-400 mt-4.5">
       <span class="inline-flex items-center gap-1.5 text-pink-700 font-medium">
         <i class="fa-solid fa-shield-halved text-pink-600"></i>
         Verified Safe
@@ -246,9 +310,9 @@
     </div>
 
     <!-- Quick instructions / Support link -->
-    <div class="mt-8 pt-6 border-t border-pink-100 w-full flex items-center justify-between text-[11px] text-slate-500">
+    <div class="mt-8 pt-6 border-t border-pink-500/30 w-full flex items-center justify-between text-[11px] text-slate-400">
       <span class="flex items-center gap-1.5">
-        <i class="fa-solid fa-mobile-screen text-slate-500"></i> Android 6.0+ Supported
+        <i class="fa-solid fa-mobile-screen text-slate-400"></i> Android 6.0+ Supported
       </span>
       <button onclick="toggleHelpModal(true)" class="hover:text-pink-700 transition underline underline-offset-2 flex items-center gap-1 cursor-pointer">
         <i class="fa-solid fa-circle-question"></i> How to Install?
@@ -259,28 +323,28 @@
 
   <!-- Download Toast / Progress Notification Modal -->
   <div id="downloadModal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
-    <div class="bg-white border border-pink-200 rounded-3xl p-6 w-full max-w-sm text-center shadow-2xl relative transform scale-95 transition-transform duration-300" id="downloadModalCard">
-      <button onclick="closeDownloadModal()" class="absolute top-4 right-4 text-slate-500 hover:text-pink-700 text-lg">
+    <div class="bg-slate-950 border border-pink-500/40 rounded-3xl p-6 w-full max-w-sm text-center shadow-2xl relative transform scale-95 transition-transform duration-300" id="downloadModalCard">
+      <button onclick="closeDownloadModal()" class="absolute top-4 right-4 text-slate-400 hover:text-pink-700 text-lg">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
-      <div class="w-16 h-16 rounded-full bg-pink-100 text-pink-600 flex items-center justify-center mx-auto mb-4 text-2xl border border-pink-200" id="modalIcon">
+      <div class="w-16 h-16 rounded-full bg-pink-100 text-pink-600 flex items-center justify-center mx-auto mb-4 text-2xl border border-pink-500/40" id="modalIcon">
         <i class="fa-solid fa-arrow-down animate-bounce"></i>
       </div>
 
-      <h3 class="text-lg font-bold text-slate-900 mb-1" id="modalTitle">Starting Download...</h3>
-      <p class="text-xs text-slate-500 mb-4" id="modalDesc">BOLO567_v4.2.0_official.apk is downloading directly to your device.</p>
+      <h3 class="text-lg font-bold text-white mb-1" id="modalTitle">Starting Download...</h3>
+      <p class="text-xs text-slate-400 mb-4" id="modalDesc">BOLO567_v4.2.0_official.apk is downloading directly to your device.</p>
 
       <!-- Progress bar -->
       <div class="w-full bg-pink-100 rounded-full h-2 mb-3 overflow-hidden">
         <div id="downloadProgress" class="bg-gradient-to-r from-pink-700 to-blue-400 h-2 rounded-full w-0 transition-all duration-300"></div>
       </div>
-      <div class="text-[11px] text-slate-500 flex justify-between px-1 mb-4">
+      <div class="text-[11px] text-slate-400 flex justify-between px-1 mb-4">
         <span id="downloadStatusText">Connecting...</span>
         <span id="downloadPercent">0%</span>
       </div>
 
-      <div class="bg-pink-50 rounded-xl p-3 text-left border border-pink-100 text-[11px] text-slate-600 space-y-1 mb-4">
+      <div class="bg-pink-50 rounded-xl p-3 text-left border border-pink-500/30 text-[11px] text-slate-300 space-y-1 mb-4">
         <p class="font-semibold text-pink-700 flex items-center gap-1.5">
           <i class="fa-solid fa-circle-info"></i> If prompt appears:
         </p>
@@ -295,39 +359,39 @@
 
   <!-- Help / Installation Guide Modal -->
   <div id="helpModal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
-    <div class="bg-white border border-pink-200 rounded-3xl p-6 w-full max-w-sm text-center shadow-2xl relative">
-      <button onclick="toggleHelpModal(false)" class="absolute top-4 right-4 text-slate-500 hover:text-pink-700 text-lg">
+    <div class="bg-slate-950 border border-pink-500/40 rounded-3xl p-6 w-full max-w-sm text-center shadow-2xl relative">
+      <button onclick="toggleHelpModal(false)" class="absolute top-4 right-4 text-slate-400 hover:text-pink-700 text-lg">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
-      <div class="w-12 h-12 rounded-2xl bg-rose-600/20 text-pink-700 flex items-center justify-center mx-auto mb-3 text-xl border border-pink-200">
+      <div class="w-12 h-12 rounded-2xl bg-rose-600/20 text-pink-700 flex items-center justify-center mx-auto mb-3 text-xl border border-pink-500/40">
         <i class="fa-solid fa-gear"></i>
       </div>
 
-      <h3 class="text-base font-bold text-slate-900 mb-1">How to Install BOLO567 APK</h3>
-      <p class="text-xs text-slate-500 mb-4">3 Simple steps to get started</p>
+      <h3 class="text-base font-bold text-white mb-1">How to Install BOLO567 APK</h3>
+      <p class="text-xs text-slate-400 mb-4">3 Simple steps to get started</p>
 
-      <div class="text-left space-y-3 text-xs text-slate-600 mb-5">
-        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-100">
+      <div class="text-left space-y-3 text-xs text-slate-300 mb-5">
+        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-500/30">
           <div class="w-5 h-5 rounded-full bg-pink-600 text-white flex items-center justify-center text-[10px] font-bold shrink-0 mt-0.5">1</div>
           <div>
-            <strong class="text-slate-900 block">Download APK</strong>
+            <strong class="text-white block">Download APK</strong>
             Click on "Download APK" button and save file.
           </div>
         </div>
 
-        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-100">
+        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-500/30">
           <div class="w-5 h-5 rounded-full bg-pink-600 text-white flex items-center justify-center text-[10px] font-bold shrink-0 mt-0.5">2</div>
           <div>
-            <strong class="text-slate-900 block">Allow Unknown Sources</strong>
+            <strong class="text-white block">Allow Unknown Sources</strong>
             Go to Settings &gt; Security &gt; Enable "Install Unknown Apps".
           </div>
         </div>
 
-        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-100">
+        <div class="flex items-start gap-3 bg-pink-50 p-2.5 rounded-xl border border-pink-500/30">
           <div class="w-5 h-5 rounded-full bg-pink-600 text-white flex items-center justify-center text-[10px] font-bold shrink-0 mt-0.5">3</div>
           <div>
-            <strong class="text-slate-900 block">Open &amp; Enjoy</strong>
+            <strong class="text-white block">Open &amp; Enjoy</strong>
             Tap the downloaded APK in notification bar to install and launch.
           </div>
         </div>
