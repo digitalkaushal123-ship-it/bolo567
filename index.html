@@ -173,6 +173,85 @@
     #countdownTimer { text-shadow: 0 0 16px rgba(219,39,119,.5); }
   </style>
 
+
+  <style>
+    html, body { background-color: #062b29 !important; }
+    body {
+      background:
+        radial-gradient(ellipse at 50% 8%, rgba(12,150,126,.22), transparent 42%),
+        radial-gradient(ellipse at 10% 85%, rgba(15,118,110,.18), transparent 40%),
+        linear-gradient(145deg, #061f20 0%, #073331 52%, #041b1c 100%) !important;
+      color: #f5fbf8 !important;
+    }
+    .bg-cyber-grid {
+      background-image:
+        linear-gradient(to right, rgba(35,196,161,.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(35,196,161,.045) 1px, transparent 1px) !important;
+    }
+    .fixed.top-1\/4, .fixed.bottom-10 { opacity: .2 !important; }
+    .badge-outer-glow {
+      background: linear-gradient(145deg, #facc15, #0b987d 48%, #f59e0b) !important;
+      box-shadow: 0 0 0 2px rgba(255,255,255,.08), 0 20px 38px rgba(0,0,0,.55),
+        0 0 38px rgba(13,148,136,.3), inset 0 2px 5px rgba(255,255,255,.3) !important;
+    }
+    .badge-outer-glow > div {
+      background: radial-gradient(circle at 35% 18%, #174e49 0%, #082e2d 55%, #041d1e 100%) !important;
+      border: 2px solid #eab308 !important;
+      box-shadow: inset 0 8px 18px rgba(255,255,255,.08), inset 0 -12px 24px rgba(0,0,0,.65), 0 12px 25px rgba(0,0,0,.45) !important;
+    }
+    .badge-outer-glow svg path { filter: drop-shadow(0 2px 2px rgba(0,0,0,.25)); }
+    .badge-outer-glow > div > div:nth-of-type(2) > div {
+      background: linear-gradient(90deg, #b77908, #facc15, #b77908) !important;
+      border-color: rgba(255,230,120,.8) !important;
+    }
+    h1 {
+      color: #f8fafc !important;
+      text-shadow: 0 3px 0 #064e3b, 0 8px 18px rgba(0,0,0,.55) !important;
+    }
+    .text-pink-700, .text-pink-600, .text-blue-700 { color: #facc15 !important; }
+    .text-slate-200, .text-slate-300 { color: #d5e7e3 !important; }
+    .text-slate-400 { color: #9bb8b3 !important; }
+    .border-pink-500\/40, .border-pink-500\/30, .border-pink-500\/\[?\] { border-color: rgba(45,212,191,.32) !important; }
+    .pill-glow {
+      background: linear-gradient(145deg, #0b3d39, #062725) !important;
+      border: 1px solid rgba(250,204,21,.45) !important;
+      box-shadow: 0 5px 0 #031a19, 0 10px 22px rgba(0,0,0,.4) !important;
+    }
+    .rounded-2xl, .rounded-3xl, .rounded-xl {
+      box-shadow: 0 9px 22px rgba(0,0,0,.32);
+    }
+    #countdownTimer { color: #facc15 !important; text-shadow: 0 0 14px rgba(250,204,21,.35); }
+    #downloadBtn {
+      background: linear-gradient(180deg, #ffe45c 0%, #facc15 48%, #d99a06 100%) !important;
+      color: #062b29 !important;
+      border: 1px solid rgba(255,244,170,.85) !important;
+      text-shadow: 0 1px 0 rgba(255,255,255,.35) !important;
+      box-shadow: 0 8px 0 #8a5b05, 0 14px 25px rgba(0,0,0,.48), 0 0 28px rgba(250,204,21,.16) !important;
+    }
+    #downloadBtn:active { box-shadow: 0 2px 0 #8a5b05, 0 5px 12px rgba(0,0,0,.5) !important; }
+    .bg-pink-50, .bg-pink-100, .bg-pink-200, .bg-rose-600\/20 {
+      background: linear-gradient(145deg, #0c403b, #082b2b) !important;
+      color: #d5e7e3 !important;
+    }
+    .bg-gradient-to-r.from-pink-700, .bg-gradient-to-r.from-pink-700.to-blue-600 {
+      background-image: linear-gradient(100deg, #0b8f78, #0b625c) !important;
+    }
+    .border-pink-500\/40, .border-pink-500\/30, .border-blue-500\/40 {
+      border-color: rgba(45,212,191,.35) !important;
+    }
+    #modalIcon { background: linear-gradient(145deg, #facc15, #d99a06) !important; color: #082b2b !important; border-color: #fde68a !important; }
+    #downloadProgress { background: linear-gradient(90deg, #0f9d83, #facc15) !important; }
+    #downloadModalCard, #helpModal > div {
+      background: linear-gradient(145deg, #0b3b37, #062524) !important;
+      border-color: rgba(45,212,191,.35) !important;
+    }
+    #downloadModal .bg-pink-50, #helpModal .bg-pink-50 {
+      background: #0a302e !important;
+      border-color: rgba(45,212,191,.25) !important;
+    }
+    #helpModal .bg-pink-600 { background: #d6a80b !important; color: #062b29 !important; }
+  </style>
+
 </head>
 <body class="min-h-screen bg-[#080817] text-white flex items-center justify-center p-4 relative bg-cyber-grid selection:bg-pink-500 selection:text-white">
 
@@ -284,18 +363,7 @@
       <span>DOWNLOAD APK</span>
     </button>
 
-    <!-- Featured Names -->
-    <div class="w-full mt-4 grid grid-cols-3 gap-2" aria-label="Featured names">
-      <div class="rounded-xl border border-pink-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
-        <span class="block text-xs sm:text-sm font-extrabold text-pink-700">Main Mazar</span>
-      </div>
-      <div class="rounded-xl border border-blue-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
-        <span class="block text-xs sm:text-sm font-extrabold text-blue-700">Mila Day</span>
-      </div>
-      <div class="rounded-xl border border-pink-500/40 bg-slate-950/90 px-2 py-3 text-center shadow-sm">
-        <span class="block text-xs sm:text-sm font-extrabold text-pink-700">Karnataka Day</span>
-      </div>
-    </div>
+
 
     <!-- Meta / Verification Footnotes -->
     <div class="flex items-center justify-center flex-wrap gap-x-3 gap-y-1 text-xs text-slate-400 mt-4.5">
